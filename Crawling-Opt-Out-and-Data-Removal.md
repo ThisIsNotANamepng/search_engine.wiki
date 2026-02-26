@@ -12,3 +12,4 @@ However, if you don't want to be included in our index, don't want our scrapers 
 
 ## Data removal
 
+If we've indexed your data and you would like it removed, email us at [future email] and we'll remove it as soon as possible no questions asked
